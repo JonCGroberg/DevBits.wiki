@@ -1,11 +1,8 @@
 # Welcome to the microbloglite-capstone wiki!
 
-## Url Links
-
 ##### Api Url 
-> https://microbloglite.onrender.com/
+> http://microbloglite.us-east-2.elasticbeanstalk.com/auth/login
 
-##### Respository Url
 
-> https://github.com/JonCGroberg/microbloglite-capstone-starter
+
 
