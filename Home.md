@@ -5,7 +5,8 @@
 
 ### Auth Flow
 
-![Screenshot 2023-12-21 at 9 07 48 AM (1)](https://github.com/JonCGroberg/microbloglite-capstone-starter/assets/26663355/07460643-399a-4269-a266-925145a92397)
+![Screenshot 2023-12-21 at 1 29 09 PM](https://github.com/JonCGroberg/microbloglite-capstone-starter/assets/26663355/3be9f965-7a81-4957-8389-723b41d5943e)
+
 
 ### Inspiration
 
