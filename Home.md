@@ -9,4 +9,4 @@
 
 ### Inspiration
 
-> https://github.com/JonCGroberg/microbloglite-capstone-starter/wiki/Inspiration
+> https://github.com/JonCGroberg/microbloglite-capstone-starter/wiki/Flow
