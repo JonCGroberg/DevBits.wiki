@@ -1,7 +1,7 @@
 # Welcome to the Bookface Dev wiki!
 
 ### Api Url 
-> http://microbloglite.us-east-2.elasticbeanstalk.com/auth/login
+> http://microbloglite.us-east-2.elasticbeanstalk.com
 
 ### Auth Flow
 
